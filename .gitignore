@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+
+# dataset (besar, dan punya lisensi sendiri)
+data/CNRPark/
+data/PKLot*/
+data/PKLot_crops/
+data/cnr_clean.csv
+
+# video dan hasil render (besar, hak cipta pembuat video)
+assets/
+outputs/*.mp4
+data/footage_check/
+data/modell/
+
+# hasil besar lain
+outputs/test_predictions.csv
