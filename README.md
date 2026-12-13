@@ -12,9 +12,9 @@ Klasifikator biner kosong/terisi per slot parkir dengan MobileNetV3-Small (PyTor
     .\.venv\Scripts\python.exe src\demo_footage.py Parking2
 
 Dataset dan video tidak disertakan karena ukuran dan lisensi. Unduh sendiri:
-- CNRPark+EXT: [tautan]
-- PKLot: [tautan]
-- Video drone: [sumber]
+- CNRPark+EXT: [https://www.kaggle.com/datasets/ddsshubham/cnrpark-ext]
+- PKLot: [https://www.kaggle.com/datasets/ammarnassanalhajali/pklot-dataset]
+- Video drone: [https://www.pexels.com/search/videos/parking/]
 
 ## Sumber
 - Almeida dkk. (2015), PKLot.
